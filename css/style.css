@@ -225,10 +225,9 @@ em { font-style: normal; background: var(--grad); -webkit-background-clip: text;
 }
 .js .tile.reveal.in { transition: opacity 900ms var(--ease-out), transform 300ms var(--ease-out), border-color 200ms ease, background-color 200ms ease; }
 .tile img { width: 44px; height: 44px; object-fit: contain; transition: transform 400ms var(--ease-out); }
-.glyph { font: 800 1.9rem/44px var(--display); letter-spacing: -.04em; color: #ff9900; height: 44px; transition: transform 400ms var(--ease-out); }
+.glyph { white-space: nowrap; font: 800 clamp(1.15rem, 2.2vw, 1.9rem)/44px var(--display); letter-spacing: -.04em; color: #ff9900; height: 44px; transition: transform 400ms var(--ease-out); }
 .tile img.inv { filter: invert(1) brightness(1.5); }
 .tile span { font-size: .85rem; color: var(--muted); text-align: center; }
-.also { margin-top: 2rem; color: var(--faint); font-size: .95rem; max-width: 60rem; }
 @media (hover: hover) and (pointer: fine) {
     .tile:hover { transform: translateY(-4px); border-color: var(--line-2); background: rgba(255, 255, 255, .07); }
     .tile:hover .glyph, .tile:hover img { transform: scale(1.12) rotate(-6deg); }
@@ -282,7 +281,7 @@ em { font-style: normal; background: var(--grad); -webkit-background-clip: text;
     .tiles { grid-template-columns: repeat(3, 1fr); gap: .6rem; }
     .tile { border-radius: 16px; }
     .tile img { width: 34px; height: 34px; }
-    .glyph { font-size: 1.5rem; line-height: 34px; height: 34px; }
+    .glyph { line-height: 34px; height: 34px; }
     .tile span { font-size: .75rem; }
     .btn-big { width: 100%; }
     .scroll-cue { display: none; }
