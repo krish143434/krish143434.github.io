@@ -2,379 +2,254 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Krishna Reddy — DevOps · MLOps · Platform Engineer</title>
     <meta name="description" content="Krishna Reddy — Staff-level DevOps, MLOps and Platform Engineer in Hyderabad. 10 years building cloud infrastructure, Kubernetes platforms and CI/CD at scale.">
     <meta property="og:title" content="Krishna Reddy — DevOps · MLOps · Platform Engineer">
     <meta property="og:description" content="10 years building cloud infrastructure, Kubernetes platforms and CI/CD at scale.">
     <meta property="og:image" content="krishna-info/profile.jpg">
-    <meta name="theme-color" content="#07090d">
+    <meta name="theme-color" content="#07070b">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-    <div class="bg-grid" aria-hidden="true"></div>
-    <div class="bg-glow" aria-hidden="true"></div>
-    <div class="cursor-glow" aria-hidden="true"></div>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="grain" aria-hidden="true"></div>
 
-    <!-- Navigation -->
     <header class="nav" id="nav">
-        <div class="container nav-inner">
-            <a href="#home" class="logo"><span class="prompt">~/</span>krishna<span class="caret"></span></a>
-            <nav class="nav-links" id="nav-links">
-                <a href="#about"><span>01.</span>about</a>
-                <a href="#stack"><span>02.</span>stack</a>
-                <a href="#experience"><span>03.</span>experience</a>
-                <a href="#domains"><span>04.</span>domains</a>
-                <a href="#contact"><span>05.</span>contact</a>
+        <div class="wrap nav-inner">
+            <a href="#top" class="logo"><span class="logo-mark" aria-hidden="true"></span>krishna</a>
+            <nav class="nav-links" aria-label="Sections">
+                <a href="#about">About</a>
+                <a href="#experience">Work</a>
+                <a href="#stack">Stack</a>
             </nav>
-            <a href="mailto:saikrishnareddy434@gmail.com" class="btn btn-ghost nav-cta">hire_me()</a>
-            <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span></button>
+            <a href="#contact" class="nav-cta">Let's talk</a>
         </div>
     </header>
 
-    <main>
-        <!-- Hero -->
-        <section id="home" class="hero">
-            <div class="container hero-grid">
-                <div class="hero-copy">
-                    <div class="status-pill reveal"><span class="pulse"></span> online · Hyderabad, IN</div>
-                    <p class="mono hero-hello reveal">$ whoami</p>
-                    <h1 class="reveal">Krishna <span class="grad">Reddy</span></h1>
-                    <p class="hero-role mono reveal">
-                        <span class="role-prefix">&gt;</span> <span id="typed"></span><span class="type-caret"></span>
-                    </p>
-                    <p class="hero-desc reveal">I build robust, scalable and secure infrastructure — the platforms, pipelines and Kubernetes tooling that let teams ship fast and run AI-powered applications reliably. Python and Go on the code side, AWS and EKS underneath.</p>
-                    <div class="hero-ctas reveal">
-                        <a href="#contact" class="btn btn-primary">Get in touch <i class="fa-solid fa-arrow-right"></i></a>
-                        <a href="#experience" class="btn btn-ghost">View my work</a>
-                    </div>
-                    <div class="hero-stats reveal">
-                        <div><strong data-count="10">0</strong><span>+ years in infra</span></div>
-                        <div><strong data-count="6">0</strong><span>companies</span></div>
-                        <div><strong data-count="30">0</strong><span>% DORA gain</span></div>
-                        <div><strong data-count="25">0</strong><span>+ tools in stack</span></div>
-                    </div>
-                </div>
+    <main id="main">
+        <!-- ============ HERO ============ -->
+        <section id="top" class="hero">
+            <div class="mesh" aria-hidden="true">
+                <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+            </div>
+            <canvas id="graph" class="graph" aria-hidden="true"></canvas>
 
-                <div class="hero-visual reveal">
-                    <div class="photo-frame">
-                        <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-                        <img src="krishna-info/profile.jpg" alt="Krishna Reddy" width="675" height="900">
-                        <div class="scanline"></div>
-                    </div>
-                    <div class="terminal hero-terminal">
-                        <div class="term-bar"><i></i><i></i><i></i><span>engineer.yaml</span></div>
-<pre class="term-body"><code><span class="c-mute">$ kubectl get engineer krishna -o yaml</span>
-<span class="c-key">apiVersion:</span> people/v1
-<span class="c-key">kind:</span> PlatformEngineer
-<span class="c-key">metadata:</span>
-  <span class="c-key">name:</span> krishna-reddy
-  <span class="c-key">region:</span> ap-south-1
-<span class="c-key">spec:</span>
-  <span class="c-key">focus:</span> [devops, mlops, platform]
-  <span class="c-key">langs:</span> [python, go, bash]
-  <span class="c-key">experience:</span> <span class="c-num">10y</span>
-<span class="c-key">status:</span>
-  <span class="c-key">phase:</span> <span class="c-ok">Running</span> <span class="c-ok">✓</span></code></pre>
+            <div class="wrap hero-inner">
+                <p class="eyebrow hero-in" style="--d:0"><span class="live" aria-hidden="true"></span>Staff Platform Engineer · Hyderabad</p>
+
+                <h1 class="title" aria-label="Krishna Reddy">
+                    <span class="line"><span class="split">Krishna</span></span>
+                    <span class="line"><span class="split outline">Reddy</span></span>
+                </h1>
+
+                <div class="hero-bottom">
+                    <p class="hero-lede hero-in" style="--d:5">I ship the <span class="hl">platforms</span>, pipelines and Kubernetes tooling that keep <span class="hl">AI products</span> running. Ten years. Six companies. Zero patience for toil.</p>
+                    <div class="hero-actions hero-in" style="--d:6">
+                        <a href="#experience" class="btn btn-glow"><span>See my work</span><span class="arrow" aria-hidden="true">→</span></a>
+                        <a href="#contact" class="btn btn-glass">Get in touch</a>
                     </div>
                 </div>
             </div>
-            <a href="#about" class="scroll-hint mono" aria-label="Scroll down">scroll <i class="fa-solid fa-arrow-down"></i></a>
+
+            <a href="#about" class="scroll-cue" aria-label="Scroll to about"><span></span></a>
         </section>
 
-        <!-- Marquee -->
-        <div class="marquee" aria-hidden="true">
-            <div class="marquee-track">
-                <span>AWS</span><span>EKS</span><span>Kubernetes</span><span>Terraform</span><span>GitHub Actions</span><span>ArgoCD</span><span>Helm</span><span>Golang</span><span>Python</span><span>Kubeflow</span><span>MLflow</span><span>Prometheus</span><span>Grafana</span><span>Datadog</span><span>Istio</span>
-                <span>AWS</span><span>EKS</span><span>Kubernetes</span><span>Terraform</span><span>GitHub Actions</span><span>ArgoCD</span><span>Helm</span><span>Golang</span><span>Python</span><span>Kubeflow</span><span>MLflow</span><span>Prometheus</span><span>Grafana</span><span>Datadog</span><span>Istio</span>
+        <!-- ============ KINETIC BAND ============ -->
+        <div class="band" aria-hidden="true">
+            <div class="band-row" data-speed="-0.35">
+                <span>Kubernetes</span><i>✦</i><span class="o">Terraform</span><i>✦</i><span>Go operators</span><i>✦</i><span class="o">GitOps</span><i>✦</i><span>MLOps</span><i>✦</i><span class="o">EKS</span><i>✦</i><span>Kubernetes</span><i>✦</i><span class="o">Terraform</span><i>✦</i>
+            </div>
+            <div class="band-row" data-speed="0.35">
+                <span class="o">ArgoCD</span><i>✦</i><span>GitHub Actions</span><i>✦</i><span class="o">Kubeflow</span><i>✦</i><span>Observability</span><i>✦</i><span class="o">Helm</span><i>✦</i><span>Python</span><i>✦</i><span class="o">ArgoCD</span><i>✦</i><span>GitHub Actions</span><i>✦</i>
             </div>
         </div>
 
-        <!-- About -->
-        <section id="about" class="section">
-            <div class="container">
-                <div class="section-head reveal">
-                    <span class="mono kicker">01 // about</span>
-                    <h2>Transforming infrastructure<br>with <span class="grad">engineering discipline</span>.</h2>
-                </div>
-                <div class="about-grid">
-                    <div class="about-text reveal">
-                        <p>As a <strong>Staff Infrastructure Engineer</strong>, I bring over a decade of experience crafting cloud platforms and DevOps practices — from managing AWS estates for banking and insurance clients to leading CI/CD consolidation and EKS migrations at scale.</p>
-                        <p>Lately my work sits where platform engineering meets machine learning: custom Kubernetes operators and CRDs in Go, automated training and deployment pipelines, and the observability that keeps ML services healthy in production.</p>
-                        <p class="mono c-mute small">// automation over toil · dynamic config over hard-coding · clean dev/prod separation</p>
-                    </div>
-                    <div class="expertise-grid">
-                        <div class="x-card reveal"><i class="fa-solid fa-cloud"></i><h3>Cloud Architecture</h3><p>AWS-first design: VPC, IAM, EKS, cost rightsizing and Graviton migration.</p></div>
-                        <div class="x-card reveal"><i class="fa-solid fa-code-branch"></i><h3>DevOps Automation</h3><p>CI/CD standardisation, GitOps with ArgoCD &amp; Flux, IaC with Terraform.</p></div>
-                        <div class="x-card reveal"><i class="fa-solid fa-dharmachakra"></i><h3>Platform Engineering</h3><p>Kubernetes operators, CRDs and Helm charts that give teams self-service.</p></div>
-                        <div class="x-card reveal"><i class="fa-solid fa-brain"></i><h3>MLOps</h3><p>Kubeflow, MLflow, feature stores and model serving on Kubernetes.</p></div>
-                    </div>
-                </div>
+        <!-- ============ ABOUT ============ -->
+        <section id="about" class="section wrap">
+            <p class="kicker reveal">01 — About</p>
+            <div class="about-top">
+                <p class="manifesto" id="manifesto">I turn messy infrastructure into calm, self-service platforms. Custom Kubernetes operators in Go, CI/CD that teams actually like, and ML pipelines that train, ship and stay observable in production.</p>
+                <figure class="portrait reveal" data-tilt>
+                    <img src="krishna-info/profile.jpg" alt="Portrait of Krishna Reddy" width="675" height="900" loading="lazy">
+                    <figcaption><span class="live" aria-hidden="true"></span>status: Running</figcaption>
+                </figure>
+            </div>
+
+            <div class="stats">
+                <div class="stat reveal"><strong data-count="10" data-suffix="+">10+</strong><span>years in infrastructure</span></div>
+                <div class="stat reveal"><strong data-count="30" data-suffix="%">30%</strong><span>better deploy frequency &amp; MTTR at Opendoor</span></div>
+                <div class="stat reveal"><strong data-count="6">6</strong><span>companies across 6 industries</span></div>
+                <div class="stat reveal"><strong data-count="4">4</strong><span>CI systems consolidated into one</span></div>
+            </div>
+
+            <div class="pillars">
+                <article class="pillar reveal" data-tilt>
+                    <span class="p-num">/01</span>
+                    <h3>Cloud architecture</h3>
+                    <p>AWS-first design: VPC, IAM, EKS, cost rightsizing and Graviton migration.</p>
+                </article>
+                <article class="pillar reveal" data-tilt>
+                    <span class="p-num">/02</span>
+                    <h3>DevOps automation</h3>
+                    <p>CI/CD standardisation, GitOps with ArgoCD and Flux, IaC with Terraform.</p>
+                </article>
+                <article class="pillar reveal" data-tilt>
+                    <span class="p-num">/03</span>
+                    <h3>Platform engineering</h3>
+                    <p>Kubernetes operators, CRDs and Helm charts that give teams self-service.</p>
+                </article>
+                <article class="pillar reveal" data-tilt>
+                    <span class="p-num">/04</span>
+                    <h3>MLOps</h3>
+                    <p>Kubeflow, MLflow, feature stores and model serving on Kubernetes.</p>
+                </article>
             </div>
         </section>
 
-        <!-- Stack -->
-        <section id="stack" class="section">
-            <div class="container">
-                <div class="section-head reveal">
-                    <span class="mono kicker">02 // stack</span>
-                    <h2>The toolbox.</h2>
-                </div>
-                <div class="stack-grid">
-                    <div class="stack-group reveal">
-                        <h3 class="mono"><span>▸</span> cloud &amp; os</h3>
-                        <div class="chips">
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="" class="invert">AWS</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="">Azure</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="">Linux</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" alt="">Nginx</span>
-                        </div>
+        <!-- ============ EXPERIENCE ============ -->
+        <section id="experience" class="section wrap">
+            <p class="kicker reveal">02 — Work</p>
+            <h2 class="h2 reveal">Ten years of <em>keeping things up.</em></h2>
+
+            <ol class="jobs">
+                <li class="job reveal">
+                    <div class="job-head">
+                        <span class="job-when">2023 — 2025</span>
+                        <h3>Opendoor</h3>
+                        <p class="job-role">Staff Infrastructure Engineer · Real estate tech</p>
                     </div>
-                    <div class="stack-group reveal">
-                        <h3 class="mono"><span>▸</span> containers &amp; mesh</h3>
-                        <div class="chips">
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" alt="">Kubernetes</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="">Docker</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/helm/helm-original.svg" alt="">Helm</span>
-                            <span class="chip"><i class="fa-solid fa-circle-nodes"></i>Istio</span>
-                            <span class="chip"><i class="fa-solid fa-link"></i>Linkerd</span>
-                        </div>
+                    <div class="job-body">
+                        <ul>
+                            <li>Led CI/CD migration from Travis, Concourse, Jenkins and CircleCI to GitHub Actions, standardising workflows across teams.</li>
+                            <li>Built DORA metrics tracking with GitHub Actions and Datadog, driving a <strong>30% improvement</strong> in deployment frequency and MTTR.</li>
+                            <li>Migrated workloads from legacy kops clusters to Amazon EKS; cut cost through rightsizing and AWS Graviton.</li>
+                            <li>Led a team of three; built Go operators and CRDs for the internal MLOps platform.</li>
+                        </ul>
+                        <p class="tags"><span>GitHub Actions</span><span>EKS</span><span>Datadog</span><span>Helm</span><span>Go</span></p>
                     </div>
-                    <div class="stack-group reveal">
-                        <h3 class="mono"><span>▸</span> iac &amp; gitops</h3>
-                        <div class="chips">
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" alt="">Terraform</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" alt="" class="invert">Ansible</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" alt="">ArgoCD</span>
-                            <span class="chip"><i class="fa-solid fa-water"></i>Flux</span>
-                        </div>
+                </li>
+                <li class="job reveal">
+                    <div class="job-head">
+                        <span class="job-when">2022 — 2023</span>
+                        <h3>Hubilo</h3>
+                        <p class="job-role">Lead DevOps Engineer · Virtual events SaaS</p>
                     </div>
-                    <div class="stack-group reveal">
-                        <h3 class="mono"><span>▸</span> ci/cd</h3>
-                        <div class="chips">
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" alt="">GitHub Actions</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" alt="">Jenkins</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/circleci/circleci-plain.svg" alt="" class="invert">CircleCI</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="">Git</span>
-                        </div>
+                    <div class="job-body">
+                        <ul>
+                            <li>Built AWS infrastructure with Terraform and led architecture of the entire DevOps toolchain.</li>
+                            <li>Ran Kubernetes with GitOps through ArgoCD and Flux; multi-cloud microservices for the events platform.</li>
+                            <li>Architected an MLOps pipeline with Kubeflow and MLflow, a feature store, and Go operators for model serving.</li>
+                        </ul>
+                        <p class="tags"><span>Terraform</span><span>ArgoCD</span><span>Kubeflow</span><span>MLflow</span><span>Django</span></p>
                     </div>
-                    <div class="stack-group reveal">
-                        <h3 class="mono"><span>▸</span> languages &amp; apis</h3>
-                        <div class="chips">
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" alt="">Golang</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="">Python</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="" class="invert">Bash</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="" class="invert">Django REST</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="">FastAPI</span>
-                        </div>
+                </li>
+                <li class="job reveal">
+                    <div class="job-head">
+                        <span class="job-when">2021 — 2022</span>
+                        <h3>Techmojo</h3>
+                        <p class="job-role">DevOps Engineer · Media for Red Ventures</p>
                     </div>
-                    <div class="stack-group reveal">
-                        <h3 class="mono"><span>▸</span> observability</h3>
-                        <div class="chips">
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" alt="">Prometheus</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" alt="">Grafana</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/elasticsearch/elasticsearch-original.svg" alt="">Elasticsearch</span>
-                            <span class="chip"><i class="fa-solid fa-dog"></i>Datadog</span>
-                        </div>
+                    <div class="job-body">
+                        <ul>
+                            <li>Established CI/CD with Terraform Cloud and CircleCI for broadcasting applications.</li>
+                            <li>Orchestrated deployments on EKS; managed VPC, S3, IAM, ECS, ECR and Route 53.</li>
+                        </ul>
+                        <p class="tags"><span>Terraform Cloud</span><span>CircleCI</span><span>EKS</span></p>
                     </div>
-                    <div class="stack-group reveal wide">
-                        <h3 class="mono"><span>▸</span> mlops</h3>
-                        <div class="chips">
-                            <span class="chip"><i class="fa-solid fa-diagram-project"></i>Kubeflow</span>
-                            <span class="chip"><i class="fa-solid fa-flask"></i>MLflow</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="">TensorFlow</span>
-                            <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="">PyTorch</span>
-                            <span class="chip"><i class="fa-solid fa-database"></i>Feast</span>
-                        </div>
+                </li>
+                <li class="job reveal">
+                    <div class="job-head">
+                        <span class="job-when">2019 — 2021</span>
+                        <h3>Unifytech</h3>
+                        <p class="job-role">DevOps Engineer · Pharma for Roche</p>
                     </div>
-                </div>
-            </div>
+                    <div class="job-body">
+                        <ul>
+                            <li>Migrated Java applications to EKS; Jenkins as code with Groovy shared libraries and Go tooling.</li>
+                            <li>Automated AWS with Boto3; rolled out Aqua Security, Kong and Istio; tuned Elasticsearch at scale.</li>
+                        </ul>
+                        <p class="tags"><span>Jenkins</span><span>Istio</span><span>Boto3</span><span>Elasticsearch</span></p>
+                    </div>
+                </li>
+                <li class="job reveal">
+                    <div class="job-head">
+                        <span class="job-when">2018 — 2019</span>
+                        <h3>Broadridge</h3>
+                        <p class="job-role">Member Technical, DevOps · Financial services</p>
+                    </div>
+                    <div class="job-body">
+                        <ul>
+                            <li>Build and release, Linux administration, high-severity incident handling and vulnerability remediation.</li>
+                        </ul>
+                        <p class="tags"><span>Jenkins</span><span>Linux</span><span>Checkmarx</span></p>
+                    </div>
+                </li>
+                <li class="job reveal">
+                    <div class="job-head">
+                        <span class="job-when">2015 — 2018</span>
+                        <h3>DXC Technology</h3>
+                        <p class="job-role">System Administrator · Insurance &amp; banking</p>
+                    </div>
+                    <div class="job-body">
+                        <ul>
+                            <li>Managed AWS environments for enterprise clients; automation with Ansible and Terraform; IAM best practices.</li>
+                        </ul>
+                        <p class="tags"><span>AWS</span><span>Ansible</span><span>Terraform</span></p>
+                    </div>
+                </li>
+            </ol>
         </section>
 
-        <!-- Experience -->
-        <section id="experience" class="section">
-            <div class="container">
-                <div class="section-head reveal">
-                    <span class="mono kicker">03 // experience</span>
-                    <h2>git log <span class="grad">--career</span></h2>
-                </div>
-
-                <div class="log">
-                    <article class="commit reveal">
-                        <div class="commit-meta mono"><span class="hash">a7f3c21</span><span class="head">HEAD</span><span class="date">Dec 2023 — Feb 2025</span></div>
-                        <h3>Staff Infrastructure Engineer <span class="at">@ Opendoor</span></h3>
-                        <ul>
-                            <li>Led CI/CD migration from Travis, Concourse CI, Jenkins and CircleCI to GitHub Actions, standardising workflows.</li>
-                            <li>Optimised DORA metrics tracking with GitHub Actions &amp; Datadog — <strong>30% improvement</strong> in deployment frequency and MTTR.</li>
-                            <li>Migrated workloads from legacy kops to Amazon EKS, improving reliability and scalability.</li>
-                            <li>Led a team of three as Staff Engineer, driving implementation and documentation.</li>
-                        </ul>
-                        <details>
-                            <summary class="mono">+ 6 more</summary>
-                            <ul>
-                                <li>Managed multi-language build &amp; deploy pipelines for Python, Golang and JavaScript.</li>
-                                <li>Created and managed Helm charts for Kubernetes deployments.</li>
-                                <li>Reduced infrastructure costs through rightsizing and AWS Graviton migration.</li>
-                                <li>Developed custom Kubernetes CRDs in Golang for the internal MLOps platform.</li>
-                                <li>Architected MLOps tooling for automated model training, versioning and deployment.</li>
-                                <li>Built custom Go operators for ML workflow orchestration and resource optimisation.</li>
-                            </ul>
-                        </details>
-                        <div class="tags"><span>GitHub Actions</span><span>EKS</span><span>Datadog</span><span>Helm</span><span>Go</span></div>
-                    </article>
-
-                    <article class="commit reveal">
-                        <div class="commit-meta mono"><span class="hash">5e90b1d</span><span class="date">May 2022 — Dec 2023</span></div>
-                        <h3>Lead DevOps Engineer <span class="at">@ Hubilo</span></h3>
-                        <ul>
-                            <li>Built and maintained AWS infrastructure with Terraform; led architecture of the entire DevOps toolchain.</li>
-                            <li>Managed Kubernetes clusters and implemented GitOps with ArgoCD and Flux.</li>
-                            <li>Architected an MLOps pipeline for AI-powered features using Kubeflow and MLflow.</li>
-                            <li>Designed and deployed a feature store for model training and inference.</li>
-                        </ul>
-                        <details>
-                            <summary class="mono">+ 8 more</summary>
-                            <ul>
-                                <li>Developed automation scripts in Python and Shell.</li>
-                                <li>Designed RESTful APIs with Django REST Framework.</li>
-                                <li>Implemented CI/CD pipelines for Java and Node.js microservices.</li>
-                                <li>Code review and quality gates with Checkmarx and SonarCloud.</li>
-                                <li>Custom Kubernetes operators in Go for ML model deployments and inference services.</li>
-                                <li>Platform solutions for automated ML training, testing and deployment.</li>
-                                <li>Monitoring and observability for ML services with Prometheus and Grafana.</li>
-                                <li>Multi-cloud microservices architecture for the virtual events platform.</li>
-                            </ul>
-                        </details>
-                        <div class="tags"><span>Terraform</span><span>ArgoCD</span><span>Kubeflow</span><span>MLflow</span><span>Django</span></div>
-                    </article>
-
-                    <article class="commit reveal">
-                        <div class="commit-meta mono"><span class="hash">c41d8e7</span><span class="date">Aug 2021 — May 2022</span></div>
-                        <h3>DevOps Engineer <span class="at">@ Techmojo</span></h3>
-                        <ul>
-                            <li>Established CI/CD with Terraform Cloud for broadcasting applications.</li>
-                            <li>Authored CircleCI pipelines for automated test, build and deploy.</li>
-                            <li>Orchestrated deployments on AWS EKS; managed VPC, S3, IAM, ECS, ECR and Route53.</li>
-                        </ul>
-                        <div class="tags"><span>Terraform Cloud</span><span>CircleCI</span><span>EKS</span></div>
-                    </article>
-
-                    <article class="commit reveal">
-                        <div class="commit-meta mono"><span class="hash">92ab0f4</span><span class="date">Nov 2019 — Jul 2021</span></div>
-                        <h3>DevOps Engineer <span class="at">@ Unifytech</span></h3>
-                        <ul>
-                            <li>Migrated Java applications to AWS EKS for a pharmaceutical client.</li>
-                            <li>Groovy pipelines and Jenkins configured as code (JCasC); shared libraries and tools in Go.</li>
-                            <li>Automated AWS with Python Boto3; implemented Aqua Sec, Kong and Istio; tuned Elasticsearch at scale.</li>
-                        </ul>
-                        <div class="tags"><span>Jenkins</span><span>Istio</span><span>Boto3</span><span>Elasticsearch</span></div>
-                    </article>
-
-                    <article class="commit reveal">
-                        <div class="commit-meta mono"><span class="hash">3d17e6a</span><span class="date">Aug 2018 — Nov 2019</span></div>
-                        <h3>Member Technical – DevOps <span class="at">@ Broadridge</span></h3>
-                        <ul>
-                            <li>Build &amp; release, Linux administration and incident management.</li>
-                            <li>High-severity incident handling and vulnerability remediation; Checkmarx security assessments.</li>
-                        </ul>
-                        <div class="tags"><span>Jenkins</span><span>Linux</span><span>Checkmarx</span></div>
-                    </article>
-
-                    <article class="commit reveal">
-                        <div class="commit-meta mono"><span class="hash">0e5b2c9</span><span class="root">init</span><span class="date">Sep 2015 — Jul 2018</span></div>
-                        <h3>System Administrator <span class="at">@ DXC Technology</span></h3>
-                        <ul>
-                            <li>Managed AWS environments for insurance and banking clients.</li>
-                            <li>Automation with Ansible and Terraform; custom roles and playbooks for Kubernetes setup; IAM best practices.</li>
-                        </ul>
-                        <div class="tags"><span>AWS</span><span>Ansible</span><span>Terraform</span></div>
-                    </article>
-                </div>
+        <!-- ============ STACK ============ -->
+        <section id="stack" class="section wrap">
+            <p class="kicker reveal">03 — Stack</p>
+            <h2 class="h2 reveal">The <em>toolbox.</em></h2>
+            <div class="tiles">
+                <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" alt="" loading="lazy"><span>Kubernetes</span></div>
+                <div class="tile reveal"><b class="glyph" aria-hidden="true">aws</b><span>AWS</span></div>
+                <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" alt="" loading="lazy"><span>Terraform</span></div>
+                <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" alt="" loading="lazy"><span>Go</span></div>
+                <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" loading="lazy"><span>Python</span></div>
+                <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" alt="" loading="lazy"><span>ArgoCD</span></div>
+                <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" alt="" loading="lazy"><span>GitHub Actions</span></div>
+                <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/helm/helm-original.svg" alt="" class="inv" loading="lazy"><span>Helm</span></div>
+                <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="" loading="lazy"><span>Docker</span></div>
+                <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" alt="" loading="lazy"><span>Prometheus</span></div>
+                <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" alt="" loading="lazy"><span>Grafana</span></div>
+                <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="" loading="lazy"><span>PyTorch</span></div>
             </div>
+            <p class="also reveal">Also: Azure · Linux · Nginx · Istio · Linkerd · Ansible · Flux · Jenkins · CircleCI · Bash · Django REST · FastAPI · Elasticsearch · Datadog · Kubeflow · MLflow · Feast · TensorFlow</p>
         </section>
 
-        <!-- Domains -->
-        <section id="domains" class="section">
-            <div class="container">
-                <div class="section-head reveal">
-                    <span class="mono kicker">04 // domains</span>
-                    <h2>Industries I've shipped for.</h2>
-                </div>
-                <div class="domain-grid">
-                    <article class="d-card reveal">
-                        <span class="d-idx mono">/01</span><i class="fa-solid fa-house-signal"></i>
-                        <h3>Real Estate Tech</h3>
-                        <p>CI/CD consolidation, DORA metrics, cloud cost optimisation and team leadership at Opendoor.</p>
-                        <div class="tags"><span>GitHub Actions</span><span>Datadog</span><span>EKS</span></div>
-                    </article>
-                    <article class="d-card reveal">
-                        <span class="d-idx mono">/02</span><i class="fa-solid fa-video"></i>
-                        <h3>Virtual Events &amp; SaaS</h3>
-                        <p>Microservices, multi-cloud infrastructure, APIs and security for Hubilo's event platform.</p>
-                        <div class="tags"><span>ArgoCD</span><span>Prometheus</span><span>Linkerd</span></div>
-                    </article>
-                    <article class="d-card reveal">
-                        <span class="d-idx mono">/03</span><i class="fa-solid fa-tower-broadcast"></i>
-                        <h3>Media &amp; Broadcasting</h3>
-                        <p>Pipeline design, Kubernetes orchestration and AWS integration for Red Ventures' broadcasting apps.</p>
-                        <div class="tags"><span>Terraform Cloud</span><span>CircleCI</span><span>EKS</span></div>
-                    </article>
-                    <article class="d-card reveal">
-                        <span class="d-idx mono">/04</span><i class="fa-solid fa-capsules"></i>
-                        <h3>Healthcare &amp; Pharma</h3>
-                        <p>Infrastructure modernisation for Roche: Kubernetes migration, service mesh and security compliance.</p>
-                        <div class="tags"><span>EKS</span><span>Istio</span><span>Aqua Sec</span></div>
-                    </article>
-                    <article class="d-card reveal">
-                        <span class="d-idx mono">/05</span><i class="fa-solid fa-chart-line"></i>
-                        <h3>Financial Services</h3>
-                        <p>Build &amp; release, incident management and vulnerability remediation for Broadridge.</p>
-                        <div class="tags"><span>Jenkins</span><span>Checkmarx</span><span>Linux</span></div>
-                    </article>
-                    <article class="d-card reveal">
-                        <span class="d-idx mono">/06</span><i class="fa-solid fa-building-columns"></i>
-                        <h3>Insurance &amp; Banking</h3>
-                        <p>AWS environments, automation and security management for DXC's enterprise clients.</p>
-                        <div class="tags"><span>AWS</span><span>Ansible</span><span>Terraform</span></div>
-                    </article>
-                </div>
+        <!-- ============ CONTACT ============ -->
+        <section id="contact" class="contact">
+            <div class="mesh mesh-contact" aria-hidden="true">
+                <span class="blob b1"></span><span class="blob b3"></span>
             </div>
-        </section>
-
-        <!-- Contact -->
-        <section id="contact" class="section">
-            <div class="container">
-                <div class="contact-card reveal">
-                    <span class="mono kicker">05 // contact</span>
-                    <h2>Let's build something<br><span class="grad">that stays up.</span></h2>
-                    <p>Open to conversations about platform, DevOps and MLOps roles, consulting, or just swapping notes on Kubernetes.</p>
-                    <div class="terminal contact-term">
-                        <div class="term-bar"><i></i><i></i><i></i><span>zsh</span></div>
-                        <div class="term-body mono">
-                            <span class="c-mute">$</span> echo $EMAIL<br>
-                            <span class="c-ok" id="email">saikrishnareddy434@gmail.com</span>
-                            <button class="copy-btn" id="copy-email" aria-label="Copy email"><i class="fa-regular fa-copy"></i> <span>copy</span></button>
-                        </div>
-                    </div>
-                    <div class="contact-actions">
-                        <a href="mailto:saikrishnareddy434@gmail.com" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send an email</a>
-                        <a href="https://linkedin.com/in/krish143434/" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-                        <a href="https://github.com/krish143434" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fa-brands fa-github"></i> GitHub</a>
-                    </div>
+            <div class="wrap contact-inner">
+                <p class="kicker reveal">04 — Contact</p>
+                <h2 class="giant reveal">Let's build<br>something <em>that stays up.</em></h2>
+                <p class="contact-lede reveal">Platform, DevOps and MLOps roles, consulting, or just swapping notes on Kubernetes.</p>
+                <div class="contact-actions reveal">
+                    <a href="mailto:saikrishnareddy434@gmail.com" class="btn btn-glow btn-big magnetic" id="email">saikrishnareddy434@gmail.com</a>
+                    <button class="btn btn-glass" id="copy-email" type="button"><span>Copy</span></button>
                 </div>
+                <ul class="socials reveal">
+                    <li><a href="https://linkedin.com/in/krish143434/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+                    <li><a href="https://github.com/krish143434" target="_blank" rel="noopener">GitHub ↗</a></li>
+                </ul>
             </div>
         </section>
     </main>
 
-    <footer class="footer">
-        <div class="container footer-inner mono">
-            <span>© <span id="year">2025</span> Krishna Reddy</span>
-            <span class="c-mute">deployed via GitHub Pages · <span class="c-ok">●</span> all systems operational</span>
-        </div>
+    <footer class="footer wrap">
+        <span>© <span id="year">2026</span> Krishna Reddy</span>
+        <span><span class="live" aria-hidden="true"></span> All systems operational</span>
     </footer>
 
     <script src="js/main.js"></script>
